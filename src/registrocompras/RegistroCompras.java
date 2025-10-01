@@ -21,10 +21,16 @@ public class RegistroCompras {
         double totalCompras = compra1 + compra2 + compra3;
         double promedioCompras = totalCompras / 3;
 
+        // Calcular compra mayor y menor
+        double compraMayor = Math.max(compra1, Math.max(compra2, compra3));
+        double compraMenor = Math.min(compra1, Math.min(compra2, compra3));
+
         // Mostrar resultados
         System.out.println("\n===== RESULTADOS =====");
         System.out.println("Cliente           : " + nombre);
         System.out.println("Total compras     : " + totalCompras);
         System.out.println("Promedio compras  : " + promedioCompras);
+        System.out.println("Compra mayor      : " + compraMayor);
+        System.out.println("Compra menor      : " + compraMenor);
     }
 }
